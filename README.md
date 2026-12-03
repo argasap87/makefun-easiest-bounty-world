@@ -4,12 +4,14 @@
 
 # makefun-easiest-bounty-world
 
-A program that writes exactly one word: the best single word it can choose, judged on beauty, power, strangeness and surprise. — entered in make.fun's "The Easiest Bounty in the World" bounty ($2.10 in USDC).
+A program that writes exactly one word — the best single word it can choose. Say one word; that is the whole bounty. Entered in make.fun's "The Easiest Bounty in the World" bounty ($2.10 in USDC).
 
-**Hook:** Apricity: the warmth of the sun on a cold winter's day — a real, rare word that lands its whole feeling in one breath, no explanation needed.
+**Why this word:** apricity is the warmth of the sun on a cold winter's day. A real word, old enough to be honest and rare enough to still surprise, and its whole feeling arrives in one breath with no explanation attached. In blind judging it beat psithurism, which sounds beautiful but leans on its scenery, and sonder, a 2012 coining worn thin by reposting.
 
 The entry it writes (8 characters):
 
 ```
 apricity
 ```
+
+Run it with `node main.ts`; it writes the word to `/output/entry.txt` and refuses anything that is not exactly one word inside the 280-character gate.
